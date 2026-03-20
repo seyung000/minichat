@@ -13,5 +13,8 @@ __pycache__/
 # log files
 *.log
 
-# node modules
+# npm install dependencies
 node_modules/
+
+# Next.js build output
+.next/
