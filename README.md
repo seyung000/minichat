@@ -123,6 +123,6 @@ python -m backend.sample_chat
 |---------|-------|-----|
 | `ValueError: X_API_KEY not set` | Missing `.env` file | Create `.env` with `X_API_KEY=...` in project root |
 | `No solution found … request` | Typo in `requirements.txt` | Package is `requests`, not `request` |
-| Frontend shows `(오류가 발생했습니다)` | Backend not running or CORS mismatch | Make sure `uvicorn` is running on port 8000 |
+| Frontend shows <br>`(오류가 발생했습니다)` | Backend not running or CORS mismatch | Make sure `uvicorn` is running on port 8000 |
 | First message is slow | Embedding model downloading | Wait ~30s on first ever run |
 | `collection.count()` returns 0 after restart | Normal — ChromaDB loaded fresh | Data is in `./chroma_db/`; check the folder exists |
