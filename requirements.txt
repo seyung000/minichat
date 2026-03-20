@@ -1,0 +1,7 @@
+requests==2.32.5
+lingua-language-detector==2.2.0
+python-dotenv==1.2.2
+fastapi
+uvicorn[standard]
+chromadb
+sentence-transformers

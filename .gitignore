@@ -1,0 +1,17 @@
+# environment variables
+.env
+
+# virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# log files
+*.log
+
+# node modules
+node_modules/
